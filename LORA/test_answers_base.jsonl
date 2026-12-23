@@ -1,0 +1,500 @@
+{"id": "t_0001", "calls": null}
+{"id": "t_0002", "calls": null}
+{"id": "t_0003", "calls": [{"name": "ip_lookup", "ip": "192.168.1.1"}, {"name": "ip_lookup", "ip": "10.0.0.1"}]}
+{"id": "t_0004", "calls": [{"name": "risk", "symbol": "BIL", "dp": "2", "country": "Spain"}, {"name": "risk", "symbol": "SHY", "dp": "2", "country": "Spain"}]}
+{"id": "t_0005", "calls": [{"name": "domain_name", "domain_name": "google.com"}, {"name": "get_country_population", "country": "USA"}]}
+{"id": "t_0006", "calls": [{"name": "fertility_window_get", "parameters": {"menstrual_date": "2023-02-15", "cycle_length": 30}}, {"name": "view_all_food_items", "parameters": {"limit": 10}}]}
+{"id": "t_0007", "calls": []}
+{"id": "t_0008", "calls": null}
+{"id": "t_0009", "calls": [{"name": "get_car_models", "parameters": {"maker": "Tesla"}}]}
+{"id": "t_0010", "calls": [{"name": "binomial_probability", "arguments": {"n": 5, "k": 3, "p": 0.5}}, {"name": "density", "arguments": {"mass": 10, "volume": 2}}]}
+{"id": "t_0011", "calls": [{"name": "shazam_songs_get_details", "parameters": {"locale": "it-IT", "id": "97531"}}, {"name": "shazam_songs_get_details", "parameters": {"locale": "ja-JP", "id": "86420"}}]}
+{"id": "t_0012", "calls": [{"name": "check_for_disposable_emails", "email": "support@throwawaymail.com"}]}
+{"id": "t_0013", "calls": [{"name": "get_range", "parameters": {"start": 100, "end": 200}}, {"name": "fibonacci", "parameters": {"n": 20}}]}
+{"id": "t_0014", "calls": [{"name": "get_specific_pizza", "parameters": {"is_id": {"description": "The ID of the pizza to retrieve.", "type": "int", "default": "1"}}}, {"name": "get_specific_pizza", "parameters": {"is_id": {"description": "The ID of the pizza to retrieve.", "type": "int", "default": "3"}}}]}
+{"id": "t_0015", "calls": []}
+{"id": "t_0016", "calls": [{"name": "numerical_derivative", "arguments": {"function": "x**2", "x": 2}}, {"name": "numerical_derivative", "arguments": {"function": "sin(x)", "x": 3.141592653589793}}]}
+{"id": "t_0017", "calls": [{"name": "recent_exchange_rates", "parameters": {"is_from": "EUR", "to": "USD,GBP"}}, {"name": "stock_v2_get_risk_rating_breakdown", "parameters": {"performanceid": "AMZN"}}]}
+{"id": "t_0018", "calls": null}
+{"id": "t_0019", "calls": [{"name": "get_item_by_id", "parameters": {"is_id": "6383989636a233ea35d1e566"}}]}
+{"id": "t_0020", "calls": null}
+{"id": "t_0021", "calls": [{"name": "get_a_conversation", "is_id": 123}, {"name": "list_all_conversation_turns", "conversation": "123", "conversation_id": 123}]}
+{"id": "t_0022", "calls": [{"name": "season_episodes", "ids": "44455,66677", "lang": "fr", "limit": 25, "offset": 0}]}
+{"id": "t_0023", "calls": [{"name": "calculate_grade", "parameters": {"scores": [75, 80, 85, 90, 95], "weights": [0.1, 0.15, 0.2, 0.25, 0.3]}}]}
+{"id": "t_0024", "calls": [{"name": "album_metadata", "is_id": "3IBcauSj5M2A6lTeffJzdv"}, {"name": "postcodes", "postcode": "700-0001"}]}
+{"id": "t_0025", "calls": null}
+{"id": "t_0026", "calls": [{"name": "get_synonyms", "word": "happy"}, {"name": "translate", "text": "Bon appétit", "dest": "ja", "src": "fr"}]}
+{"id": "t_0027", "calls": [{"name": "auto_complete_deprecated", "text": "Apple", "lang": "en", "exchange": ""}]}
+{"id": "t_0028", "calls": [{"name": "earnings", "symb": "AAPL"}]}
+{"id": "t_0029", "calls": [{"name": "mean_confidence_interval", "parameters": {"sample_size": 30, "mean": 45, "std_dev": 3, "confidence": 0.95}}]}
+{"id": "t_0030", "calls": [{"name": "artists_search", "parameters": {"q": "Adele", "page": "3", "page_size": "25", "matchmode": "strict"}}]}
+{"id": "t_0031", "calls": null}
+{"id": "t_0032", "calls": null}
+{"id": "t_0033", "calls": [{"name": "autocomplete_search", "search_value": "hobby", "search_type": "1"}, {"name": "autocomplete_search", "search_value": "education", "search_type": "1"}]}
+{"id": "t_0034", "calls": null}
+{"id": "t_0035", "calls": [{"name": "product_category_list", "country": "US"}, {"name": "details", "is_id": "123456789012", "country": "US"}]}
+{"id": "t_0036", "calls": null}
+{"id": "t_0037", "calls": [{"name": "calculate_standard_deviation", "parameters": {"numbers": [2, 4, 6, 8, 10]}}, {"name": "calculate_investment_return", "parameters": {"initial_amount": 1000, "interest_rate": 5.0, "num_years": 10}}]}
+{"id": "t_0038", "calls": []}
+{"id": "t_0039", "calls": [{"name": "is_valid_email", "email": "john_doe@example.com"}]}
+{"id": "t_0040", "calls": null}
+{"id": "t_0041", "calls": [{"name": "ip_lookup_api", "q": "8.8.8.8"}, {"name": "v1_weather", "lat": 35.6762, "lon": 139.6503, "city": "Tokyo", "state": "Japan", "country": "Japan"}]}
+{"id": "t_0042", "calls": [{"name": "top_free_ipad_apps", "country": "us", "category": "6016", "lang": "en", "num": "50"}, {"name": "get_region_details", "region_code": "CA", "country_code": "us"}, {"name": "crimes_at_location", "date": "2022-01-01", "lat": "51.5074", "lng": "0.0000"}]}
+{"id": "t_0043", "calls": null}
+{"id": "t_0044", "calls": [{"name": "note_duration", "freq1": 440, "freq2": 880, "bpm": 140}, {"name": "note_duration", "freq1": 262, "freq2": 392, "bpm": 140}]}
+{"id": "t_0045", "calls": [{"name": "reverse_words", "sentence": "The quick brown fox jumps over the lazy dog"}]}
+{"id": "t_0046", "calls": null}
+{"id": "t_0047", "calls": [{"name": "get_companies_by_sic_code", "sic_code": 5411}, {"name": "getrandomsolution", "position": "UF UR UB UL DF DR DB DL FR FL BR BL UFR URB UBL ULF DRF DFL DBR BDL"}]}
+{"id": "t_0048", "calls": []}
+{"id": "t_0049", "calls": []}
+{"id": "t_0050", "calls": [{"name": "transactions_feed", "parameters": {"s_amount_usd": "1000000000", "size": "20", "t_blockchain": "ethereum"}}]}
+{"id": "t_0051", "calls": null}
+{"id": "t_0052", "calls": [{"name": "reverse_string", "text": "Information Technology"}, {"name": "calculate_grade", "scores": [90, 92, 88], "weights": [0.4, 0.3, 0.3]}]}
+{"id": "t_0053", "calls": [{"name": "find_first_non_repeating_char", "s": "alphabet"}, {"name": "generate_random_string", "length": 12, "uppercase": false, "lowercase": true, "digits": false, "special_chars": false}]}
+{"id": "t_0054", "calls": []}
+{"id": "t_0055", "calls": [{"name": "predict_forest_area", "parameters": {"location": "Amazon Rainforest", "num_years": 10, "include_humans": false}}]}
+{"id": "t_0056", "calls": [{"name": "get_character_by_id", "parameters": {"is_id": 1009}}, {"name": "get_character_by_id", "parameters": {"is_id": 1022}}]}
+{"id": "t_0057", "calls": null}
+{"id": "t_0058", "calls": [{"name": "search_music", "keywords": "latin", "count": 30, "cursor": ""}]}
+{"id": "t_0059", "calls": null}
+{"id": "t_0060", "calls": null}
+{"id": "t_0061", "calls": null}
+{"id": "t_0062", "calls": null}
+{"id": "t_0063", "calls": [{"name": "get_profile_by_slug", "slug": "ethereum", "repo": true, "contracts": true, "links": true, "tags": true, "news": true, "flags": true, "exchanges": true, "community": true, "explorers": true}]}
+{"id": "t_0064", "calls": [{"name": "get_litecoin_block_hash", "i": 20000}, {"name": "get_litecoin_block_hash", "i": 30000}]}
+{"id": "t_0065", "calls": null}
+{"id": "t_0066", "calls": [{"name": "canvas_genres_list", "parameters": {"language": "fr"}}]}
+{"id": "t_0067", "calls": [{"name": "wrt_transformer", "arguments": {"payload": "The Bank of England announced new financial policies."}}]}
+{"id": "t_0068", "calls": [{"name": "similar_hashtags", "keyword": "nature"}, {"name": "v1_category", "count": 10, "offset": 0, "region": "US"}]}
+{"id": "t_0069", "calls": null}
+{"id": "t_0070", "calls": []}
+{"id": "t_0071", "calls": [{"name": "binomial_probability", "parameters": {"n": 10, "k": 2, "p": 0.7}}]}
+{"id": "t_0072", "calls": null}
+{"id": "t_0073", "calls": null}
+{"id": "t_0074", "calls": [{"name": "symbols_suggested", "ticker_slug": "NFLX"}, {"name": "symbols_get_option_expirations", "symbol": "GOOGL"}]}
+{"id": "t_0075", "calls": []}
+{"id": "t_0076", "calls": [{"name": "getpercentage", "sname": "Mary", "fname": "John"}]}
+{"id": "t_0077", "calls": [{"name": "is_power_of_two", "parameters": {"num": 16}}, {"name": "sort_numbers", "parameters": {"numbers": [5.5, 3.3, 7.7, 1.1], "descending": true}}]}
+{"id": "t_0078", "calls": []}
+{"id": "t_0079", "calls": null}
+{"id": "t_0080", "calls": null}
+{"id": "t_0081", "calls": []}
+{"id": "t_0082", "calls": [{"name": "airports_nonstop_routes_for_an_airport", "airportiatacode": "LAX"}]}
+{"id": "t_0083", "calls": null}
+{"id": "t_0084", "calls": []}
+{"id": "t_0085", "calls": null}
+{"id": "t_0086", "calls": [{"name": "trapezoidal_integration", "func": "x**3 - 2*x + 1", "a": 0, "b": 2, "n": 10000}]}
+{"id": "t_0087", "calls": null}
+{"id": "t_0088", "calls": [{"name": "california_alimony", "parameters": {"duration_years": 5, "payor_monthly_income": 7000, "recipient_monthly_income": 2500}}]}
+{"id": "t_0089", "calls": [{"name": "is_perfect_square", "parameters": {"num": 6}}]}
+{"id": "t_0090", "calls": null}
+{"id": "t_0091", "calls": []}
+{"id": "t_0092", "calls": [{"name": "get_user_playlists", "user_id": "jazzenthusiast"}, {"name": "youtube_topviews_year", "year": "2014"}]}
+{"id": "t_0093", "calls": [{"name": "getrandomuser", "parameters": {"count": 3}}]}
+{"id": "t_0094", "calls": null}
+{"id": "t_0095", "calls": []}
+{"id": "t_0096", "calls": [{"name": "remove_duplicates", "args": []}]}
+{"id": "t_0097", "calls": null}
+{"id": "t_0098", "calls": [{"name": "generate_password", "length": 30, "include_special": true}]}
+{"id": "t_0099", "calls": []}
+{"id": "t_0100", "calls": [{"name": "equity_intraday", "symbol": "MSFT", "interval": 1, "to": "2023-02-01 15:30", "is_from": "2023-02-01 09:30", "adjust": true}]}
+{"id": "t_0101", "calls": [{"name": "calculate_electric_field", "parameters": {"charge": 2, "distance": 2, "permitivity": 8.854e-12}}]}
+{"id": "t_0102", "calls": [{"name": "qrcode", "arguments": {"name": "johndoe@example.com"}}, {"name": "get_content", "arguments": {"url": "https://www.github.com"}}]}
+{"id": "t_0103", "calls": []}
+{"id": "t_0104", "calls": null}
+{"id": "t_0105", "calls": [{"name": "find_duplicate_number", "parameters": {"nums": [1, 2, 3, 4, 4]}}, {"name": "is_rotation", "parameters": {"str1": "rotator", "str2": "torator"}}, {"name": "is_palindrome", "parameters": {"text": "racecar"}}]}
+{"id": "t_0106", "calls": [{"name": "get_ip_location", "arguments": {"ip": "8.8.8.8"}}]}
+{"id": "t_0107", "calls": [{"name": "whois", "arguments": {"domain": "microsoft.com"}}, {"name": "whois", "arguments": {"domain": "apple.com"}}, {"name": "camelizer_get_price_chart", "arguments": {"asin": "B08539YK5S", "lang": "it", "tp": "1y"}}]}
+{"id": "t_0108", "calls": []}
+{"id": "t_0109", "calls": [{"name": "findbypincode", "pincode": 400093}, {"name": "search", "q": "Oxford"}]}
+{"id": "t_0110", "calls": []}
+{"id": "t_0111", "calls": [{"name": "get_coin_price_difference", "arguments": {"name": "MOVR"}}]}
+{"id": "t_0112", "calls": [{"name": "titles_id", "info": "base_info"}]}
+{"id": "t_0113", "calls": null}
+{"id": "t_0114", "calls": [{"name": "find_next_greater_element", "parameters": {"nums": [5, 4, 3, 2, 1]}}]}
+{"id": "t_0115", "calls": [{"name": "get_ios_app", "is_id": "504799998"}, {"name": "get_ios_app", "is_id": "885256633"}]}
+{"id": "t_0116", "calls": null}
+{"id": "t_0117", "calls": null}
+{"id": "t_0118", "calls": [{"name": "is_rotation", "arguments": {"str1": "The", "str2": "quick"}}]}
+{"id": "t_0119", "calls": [{"name": "products_v2_list_recommended", "store_id": 54321, "tcins": 987654}]}
+{"id": "t_0120", "calls": [{"name": "find_duplicate_number", "parameters": {"nums": [4, 1, 2, 3, 4, 5, 6, 7, 8, 9]}}]}
+{"id": "t_0121", "calls": null}
+{"id": "t_0122", "calls": []}
+{"id": "t_0123", "calls": [{"name": "actors_random", "limit": 10}, {"name": "ott_providers", "region": "IN"}]}
+{"id": "t_0124", "calls": [{"name": "movies_id", "parameters": {"is_id": 234567, "platform": "android", "region": "US"}}, {"name": "sticker_trending", "parameters": {"fmt": "json", "limit": 75, "offset": "50"}}]}
+{"id": "t_0125", "calls": [{"name": "search", "parameters": {"q": "renewable energy sources", "limit": 3}}, {"name": "article_page", "parameters": {"id": 3, "limit": 3}}]}
+{"id": "t_0126", "calls": [{"name": "basketball_match_statistics", "match_id": "8901234"}, {"name": "pitstopdataforarace", "year": "2018", "round": "4"}]}
+{"id": "t_0127", "calls": [{"name": "url_metrics", "target": "www.github.com"}, {"name": "url_metrics", "target": "www.reddit.com"}]}
+{"id": "t_0128", "calls": [{"name": "is_valid_ip_address", "ip": "0.0.0.0"}, {"name": "get_holidays_by_year", "year": 2021, "country_code": "JP"}]}
+{"id": "t_0129", "calls": [{"name": "news_v2_list_trending", "size": 20, "since": 1700000000, "until": 1700000000}]}
+{"id": "t_0130", "calls": [{"name": "get_sample_userprofile", "parameters": {"count": 1, "locale": "en"}}, {"name": "city_data", "parameters": {"count": 10}}]}
+{"id": "t_0131", "calls": []}
+{"id": "t_0132", "calls": null}
+{"id": "t_0133", "calls": [{"name": "stock_v2_get_analysis_report", "performanceid": "0P0000OQN8"}, {"name": "coin", "coin": "TSLA"}]}
+{"id": "t_0134", "calls": [{"name": "wire_resistance", "parameters": {"length_m": 5, "area_sq_m": 0.0002, "material": "aluminum"}}]}
+{"id": "t_0135", "calls": [{"name": "generate_password", "length": 12, "include_special": true}]}
+{"id": "t_0136", "calls": [{"name": "get_team_win_data", "year": 2010}]}
+{"id": "t_0137", "calls": null}
+{"id": "t_0138", "calls": [{"name": "replace", "text": "What the fuck are you doing?"}]}
+{"id": "t_0139", "calls": []}
+{"id": "t_0140", "calls": [{"name": "gethistoricalscoresbyyear", "parameters": {"year": "2020", "companyname": "Tesla, Inc.", "content_type": "ESG"}}]}
+{"id": "t_0141", "calls": [{"name": "artist_discography_overview", "parameters": {"is_id": "2CIMQHirSU0MQqyYHq0eOx"}}, {"name": "trends", "parameters": {"country": "US"}}]}
+{"id": "t_0142", "calls": [{"name": "shares_float", "symbol": "VISA"}, {"name": "stock_balance_sheet_stock", "symbol": "MAK"}]}
+{"id": "t_0143", "calls": [{"name": "video_post_metadata", "video": "https://www.tiktok.com/@user19/video/9876543210", "fresh": 1}, {"name": "video_post_metadata", "video": "https://www.tiktok.com/@user20/video/1234567890", "fresh": 1}, {"name": "video_post_metadata", "video": "https://www.tiktok.com/@user21/video/1123581321", "fresh": 1}]}
+{"id": "t_0144", "calls": null}
+{"id": "t_0145", "calls": null}
+{"id": "t_0146", "calls": []}
+{"id": "t_0147", "calls": [{"name": "random_quote", "parameters": {"max_length": 100, "tags": "inspirational", "limit": 3}}]}
+{"id": "t_0148", "calls": []}
+{"id": "t_0149", "calls": null}
+{"id": "t_0150", "calls": null}
+{"id": "t_0151", "calls": [{"name": "url_metrics", "target": "www.example.com"}, {"name": "url_metrics", "target": "www.github.com"}]}
+{"id": "t_0152", "calls": [{"name": "today", "parameters": {"callback": "null"}}, {"name": "verse_verse", "parameters": {"verse": "James 1:17", "callback": "null"}}]}
+{"id": "t_0153", "calls": null}
+{"id": "t_0154", "calls": [{"name": "getnews", "page": 3}, {"name": "get_location_infomation_by_zipcode", "zipcode": "90210"}]}
+{"id": "t_0155", "calls": []}
+{"id": "t_0156", "calls": [{"name": "rulesets", "lang": "it"}]}
+{"id": "t_0157", "calls": [{"name": "similar_hashtags", "keyword": "fitness"}, {"name": "search_users", "keyword": "JohnDoe"}]}
+{"id": "t_0158", "calls": null}
+{"id": "t_0159", "calls": []}
+{"id": "t_0160", "calls": [{"name": "shows_id", "parameters": {"is_id": "54321", "platform": "ios"}}, {"name": "comments", "parameters": {"is_id": "klmno", "sort_by": "top"}}]}
+{"id": "t_0161", "calls": [{"name": "independent_samples_t_test", "parameters": {"sample1": [0.5, 0.6, 0.7, 0.8, 0.9], "sample2": [1.1, 1.2, 1.3, 1.4, 1.5], "alpha": 0.05}}]}
+{"id": "t_0162", "calls": []}
+{"id": "t_0163", "calls": [{"name": "convert_hsl", "parameters": {"h": 60, "l": 60, "s": 30}}]}
+{"id": "t_0164", "calls": []}
+{"id": "t_0165", "calls": null}
+{"id": "t_0166", "calls": []}
+{"id": "t_0167", "calls": [{"name": "is_valid_ip_address", "ip": "255.255.255.255"}, {"name": "get_holidays_by_year", "year": 2022, "country_code": "AU"}]}
+{"id": "t_0168", "calls": [{"name": "is_anagram", "word1": "dear", "word2": "read"}]}
+{"id": "t_0169", "calls": [{"name": "tsv1", "dataset": "PQR", "format": "json"}]}
+{"id": "t_0170", "calls": [{"name": "analysis_list_deprecated", "parameters": {"is_id": "ALTB", "size": 20}}]}
+{"id": "t_0171", "calls": null}
+{"id": "t_0172", "calls": [{"name": "bmi", "parameters": {"height": 175, "system": "metric"}}, {"name": "fertility_window_get", "parameters": {"menstrual_date": "2023-04-01", "cycle_length": 28}}]}
+{"id": "t_0173", "calls": null}
+{"id": "t_0174", "calls": [{"name": "symbols_faq", "ticker_slug": "JPM"}, {"name": "symbols_faq", "ticker_slug": "BAC"}, {"name": "symbols_faq", "ticker_slug": "C"}]}
+{"id": "t_0175", "calls": []}
+{"id": "t_0176", "calls": [{"name": "get_play_by_play", "parameters": {"is_id": "2021020010"}}, {"name": "get_play_by_play", "parameters": {"is_id": "TwoZeroTwoOneZeroTwoZeroOneOne"}}, {"name": "get_play_by_play", "parameters": {"is_id": "2021020012"}}]}
+{"id": "t_0177", "calls": [{"name": "get_ip_zipcode", "ip": "2404:6800:4002:809::200e"}]}
+{"id": "t_0178", "calls": [{"name": "latest_news", "parameters": {"language": "en", "query": "New York Times tech conference recent", "country": "US", "lang": "en", "source": ""}}, {"name": "checkthatphone", "parameters": {"phone": "212-555-0198", "ip": "172.95.90.55"}}]}
+{"id": "t_0179", "calls": []}
+{"id": "t_0180", "calls": []}
+{"id": "t_0181", "calls": null}
+{"id": "t_0182", "calls": [{"name": "split", "arguments": {"list": [1, 2, 3, 4, 5, 6], "size": 2}}]}
+{"id": "t_0183", "calls": [{"name": "getcountrybynumber", "parameters": {"q": "5551234567"}}, {"name": "get_company_ads_count", "parameters": {"company_id": "XYZ789"}}]}
+{"id": "t_0184", "calls": [{"name": "artist_albums", "is_id": "3TVXtAsR1Inumwj472S9r4", "offset": 25, "limit": 50}]}
+{"id": "t_0185", "calls": [{"name": "binary_search", "arr": [1, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100], "target": 50}, {"name": "reverse_words", "sentence": "study hard and you will pass"}]}
+{"id": "t_0186", "calls": null}
+{"id": "t_0187", "calls": null}
+{"id": "t_0188", "calls": [{"name": "calculate_factorial", "parameters": {"n": 7}}, {"name": "is_rotation", "parameters": {"str1": "python", "str2": "thonpy"}}]}
+{"id": "t_0189", "calls": [{"name": "cities_get_information_deprecated", "is_id": "Tokyo", "aqiindex": "us", "timezone": "Asia/Singapore", "lang": "en_US"}]}
+{"id": "t_0190", "calls": [{"name": "get_sample_userprofile", "parameters": {"count": 6, "locale": "gr"}}, {"name": "get_sample_userprofile", "parameters": {"count": 8, "locale": "hu"}}]}
+{"id": "t_0191", "calls": [{"name": "categorytournaments", "parameters": {"category_id": 1572, "limit": 5}}, {"name": "get_all_servers", "parameters": {"limit": "500"}}]}
+{"id": "t_0192", "calls": null}
+{"id": "t_0193", "calls": [{"name": "consumers_detail", "parameters": {"is_id": "99887766"}}, {"name": "get_vessel_photo", "parameters": {"shipid": "44332211"}}]}
+{"id": "t_0194", "calls": [{"name": "getlearningresources", "page": 6}, {"name": "getlearningresources", "page": 8}]}
+{"id": "t_0195", "calls": [{"name": "is_power_of_two", "parameters": {"num": 8}}]}
+{"id": "t_0196", "calls": [{"name": "prime_factorization", "number": 72}]}
+{"id": "t_0197", "calls": [{"name": "market_get_compact", "parameters": {"is_id": "dow:ind,aex:ind,co1:com,gc1:com"}}, {"name": "get_3_month_historical_daily_prices", "parameters": {"ticker": "NFLX"}}]}
+{"id": "t_0198", "calls": [{"name": "is_anagram", "word1": "debit card", "word2": "bad credit"}]}
+{"id": "t_0199", "calls": [{"name": "minus_di", "symbol": "EUR/USD", "interval": "15min", "outputsize": 15, "time_period": 15}]}
+{"id": "t_0200", "calls": [{"name": "get_1_autocomplete", "keyword": "TSLA"}, {"name": "todas_as_moedas", "format": "xml"}]}
+{"id": "t_0201", "calls": []}
+{"id": "t_0202", "calls": [{"name": "get_media_info_by_url", "link": "https://www.instagram.com/p/B_123XYZ/"}]}
+{"id": "t_0203", "calls": [{"name": "title_title", "title": "moon"}]}
+{"id": "t_0204", "calls": [{"name": "get_platformlist", "parameters": {"page": 5}}, {"name": "filter_group_giveaways", "parameters": {"platform": "ps4", "type": "game.dlc"}}, {"name": "roll", "parameters": {"sides": 12, "count": 1, "advantage": false, "modifier": 4}}]}
+{"id": "t_0205", "calls": []}
+{"id": "t_0206", "calls": null}
+{"id": "t_0207", "calls": null}
+{"id": "t_0208", "calls": [{"name": "namebydomain", "domain": "virgin.com"}, {"name": "namebydomain", "domain": "tesco.com"}, {"name": "namebydomain", "domain": "bmw.com"}]}
+{"id": "t_0209", "calls": [{"name": "getusers", "parameters": {"name": "Charlie"}}, {"name": "v1_babynames", "parameters": {"popular_only": "true", "gender": "boy"}}, {"name": "tsv2", "parameters": {"dataset": "census", "subset": "demographics", "limit": 0, "format": "tsv"}}]}
+{"id": "t_0210", "calls": []}
+{"id": "t_0211", "calls": [{"name": "calculate_standard_deviation", "parameters": {"numbers": [20, 40, 60, 80, 100]}}, {"name": "final_velocity", "parameters": {"initial_velocity": 25, "acceleration": 6, "time": 5}}]}
+{"id": "t_0212", "calls": [{"name": "loginuser", "username": "john_doe", "password": "secret123"}, {"name": "getdetails", "abn": "12345678901"}]}
+{"id": "t_0213", "calls": [{"name": "us_fl", "date": "2024-01-15"}]}
+{"id": "t_0214", "calls": null}
+{"id": "t_0215", "calls": [{"name": "playlist", "is_id": "PLV3BLrRejJR_8XjiMrbev1_7RjIZTg1qb"}]}
+{"id": "t_0216", "calls": [{"name": "capture_screenshot", "url": "https://techblog.example.com"}, {"name": "capture_screenshot", "url": "https://fashionblog.example.com"}]}
+{"id": "t_0217", "calls": [{"name": "get_forecastdata_by_lat_lon", "lat": 35.6762, "lon": 139.6503, "lang": "en"}]}
+{"id": "t_0218", "calls": [{"name": "find_minimum_rotated_sorted_array", "parameters": {"nums": [30, 40, 50, 10, 20]}}]}
+{"id": "t_0219", "calls": [{"name": "hsl_to_rgb", "parameters": {"h": 60, "l": 30, "s": 25}}]}
+{"id": "t_0220", "calls": [{"name": "domainstatus", "email": "", "domain": "example.com"}]}
+{"id": "t_0221", "calls": null}
+{"id": "t_0222", "calls": null}
+{"id": "t_0223", "calls": [{"name": "triangle_area", "parameters": {"base": 9, "height": 4}}, {"name": "find_equilibrium_index", "parameters": {"arr": [3, 6, 9, 12, 15]}}, {"name": "integrate", "parameters": {"function": "x^4", "start_x": 0, "end_x": 2, "method": "trapezoid"}}]}
+{"id": "t_0224", "calls": [{"name": "gamesdata", "app_id": 440}, {"name": "get_champions", "lang": "pt"}, {"name": "free_games", "country": "PT"}]}
+{"id": "t_0225", "calls": [{"name": "getrandomword", "count": 4, "type": "adjective"}]}
+{"id": "t_0226", "calls": null}
+{"id": "t_0227", "calls": [{"name": "get_post_data_download_video_photo", "parameters": {"post_id": "d6M1N2"}}, {"name": "search", "parameters": {"type": "movie", "query": "Harry Potter", "limit": 30}}]}
+{"id": "t_0228", "calls": []}
+{"id": "t_0229", "calls": [{"name": "stock_get_stock_price", "symbol": "AMZN", "region": "US"}]}
+{"id": "t_0230", "calls": null}
+{"id": "t_0231", "calls": null}
+{"id": "t_0232", "calls": [{"name": "health", "parameters": {"language_region": "en-CA", "api_key": "YOUR_API_KEY_HERE"}}, {"name": "get_articles", "parameters": {"limit": 20, "exclude": "BBC", "source": "BBC"}}]}
+{"id": "t_0233", "calls": [{"name": "extract_entities", "text": "Apple Inc. is headquartered in Cupertino, California.", "model": ""}]}
+{"id": "t_0234", "calls": [{"name": "ticker", "t": "BNB:BNB"}]}
+{"id": "t_0235", "calls": null}
+{"id": "t_0236", "calls": null}
+{"id": "t_0237", "calls": null}
+{"id": "t_0238", "calls": [{"name": "air_quality_forecasts", "country": "netherlands", "city": "new delhi", "lat": "51.9228", "lon": "75.5740"}, {"name": "air_quality_forecasts", "country": "netherlands", "city": "beijing", "lat": "39.9042", "lon": "116.4074"}]}
+{"id": "t_0239", "calls": [{"name": "options", "ticker": "AAPL"}, {"name": "options", "ticker": "TSLA"}, {"name": "options", "ticker": "MSFT"}]}
+{"id": "t_0240", "calls": null}
+{"id": "t_0241", "calls": null}
+{"id": "t_0242", "calls": []}
+{"id": "t_0243", "calls": [{"name": "get_status_cat_image", "status": "404"}, {"name": "statistics", "duration": 6}]}
+{"id": "t_0244", "calls": [{"name": "calculate_quarterly_dividend", "parameters": {"num_shares": 50000, "total_dividend": 150000}}]}
+{"id": "t_0245", "calls": [{"name": "constructor_standings", "parameters": {"season_id": 2020}}, {"name": "baseball_league_rankings", "parameters": {"league_id": 41276}}]}
+{"id": "t_0246", "calls": [{"name": "find_next_greater_element", "parameters": {"nums": [10, 20, 30, 40, 50]}}]}
+{"id": "t_0247", "calls": []}
+{"id": "t_0248", "calls": null}
+{"id": "t_0249", "calls": []}
+{"id": "t_0250", "calls": []}
+{"id": "t_0251", "calls": [{"name": "is_valid_ip_address", "ip": "172.16.254.1"}, {"name": "structural_analysis", "building_id": "B123", "floor_numbers": [1, 2, 3, 4, 5], "analysis_mode": "dynamic"}]}
+{"id": "t_0252", "calls": [{"name": "triage_virtual", "parameters": {"is_id": "XYZ789"}}]}
+{"id": "t_0253", "calls": []}
+{"id": "t_0254", "calls": [{"name": "api_whois", "ip": "8.8.8.8", "host": "google.com", "url": "http://google.com"}]}
+{"id": "t_0255", "calls": null}
+{"id": "t_0256", "calls": null}
+{"id": "t_0257", "calls": [{"name": "community_post_comments", "cursor": "abc123"}]}
+{"id": "t_0258", "calls": [{"name": "company_info", "q": "microsoft"}, {"name": "company_info", "q": "amazon.com"}]}
+{"id": "t_0259", "calls": [{"name": "find_next_greater_element", "parameters": {"nums": [9, 7, 5, 3, 1]}}, {"name": "calculate_quarterly_dividend", "parameters": {"total_dividend": 1125000, "num_shares": 562500}}]}
+{"id": "t_0260", "calls": null}
+{"id": "t_0261", "calls": [{"name": "get_car_models", "maker": "BMW"}, {"name": "autocomplete", "q": "Statue of Liberty", "lang": "en"}]}
+{"id": "t_0262", "calls": [{"name": "events", "countries": "US,GB", "to": "2024-06-30", "is_from": "2024-01-01"}, {"name": "swift_code", "swift_code": "GOOG"}]}
+{"id": "t_0263", "calls": null}
+{"id": "t_0264", "calls": [{"name": "calculate_order_total", "parameters": {"items": ["apples", "oranges", "banana"], "quantities": [3, 2, 1], "prices": [0.5, 0.75, 0.25]}}, {"name": "structural_analysis", "parameters": {"building_id": "B123", "floor_numbers": [5, 10, 15], "analysis_mode": "dynamic"}}]}
+{"id": "t_0265", "calls": [{"name": "generate", "article": "The Impact of Globalization"}, {"name": "replace", "text": "This is not okay."}]}
+{"id": "t_0266", "calls": [{"name": "bacterial_growth", "parameters": {"initial_population": 1000, "growth_rate": 0.05, "time": 30}}]}
+{"id": "t_0267", "calls": null}
+{"id": "t_0268", "calls": [{"name": "greatest_common_divisor", "parameters": {"a": 84, "b": 36}}, {"name": "find_pairs_with_sum", "parameters": {"nums": [10, 20, 30, 40, 50], "target": 60}}]}
+{"id": "t_0269", "calls": null}
+{"id": "t_0270", "calls": []}
+{"id": "t_0271", "calls": [{"name": "serp", "query": "machine learning", "proxy": "DE", "max": "25"}]}
+{"id": "t_0272", "calls": null}
+{"id": "t_0273", "calls": [{"name": "market_get_chart", "interval": "m3", "is_id": "inmex:ind"}]}
+{"id": "t_0274", "calls": []}
+{"id": "t_0275", "calls": [{"name": "whois", "domain": "nytimes.com"}]}
+{"id": "t_0276", "calls": null}
+{"id": "t_0277", "calls": null}
+{"id": "t_0278", "calls": null}
+{"id": "t_0279", "calls": null}
+{"id": "t_0280", "calls": [{"name": "draw_cards", "num_draw": 2}]}
+{"id": "t_0281", "calls": [{"name": "listofallcircuitswithinaraceinayear", "parameters": {"round": "round", "year": "2020"}}]}
+{"id": "t_0282", "calls": [{"name": "genderify_v3", "text": "alex.smith@gmail.com"}, {"name": "genderify_v3", "text": "Alex"}, {"name": "genderify_v3", "text": "Samantha"}]}
+{"id": "t_0283", "calls": [{"name": "Michael Jordan", "min_height": null, "min_net_worth": null, "nationality": null, "max_net_worth": null, "max_height": null}, {"name": "Tom Hanks", "min_height": null, "min_net_worth": 100000000, "nationality": null, "max_net_worth": null, "max_height": null}]}
+{"id": "t_0284", "calls": null}
+{"id": "t_0285", "calls": [{"name": "shares_float", "symbol": "FB"}, {"name": "all_crypto", "page": "2", "lang": "es"}]}
+{"id": "t_0286", "calls": []}
+{"id": "t_0287", "calls": []}
+{"id": "t_0288", "calls": [{"name": "cr/la-buena-vida-cabinas", "chain_id": "cr/la-buena-vida-cabinas"}, {"name": "hotel_photos", "hotel_ids": "700000000,700000001,700000002,700000003"}]}
+{"id": "t_0289", "calls": []}
+{"id": "t_0290", "calls": null}
+{"id": "t_0291", "calls": []}
+{"id": "t_0292", "calls": null}
+{"id": "t_0293", "calls": [{"name": "tour_rankings", "parameters": {"tour_id": 2, "season": 2020}}, {"name": "get_matches_on_a_specific_date", "parameters": {"date": "2022-09-30", "utc_offset": 2}}]}
+{"id": "t_0294", "calls": []}
+{"id": "t_0295", "calls": []}
+{"id": "t_0296", "calls": null}
+{"id": "t_0297", "calls": []}
+{"id": "t_0298", "calls": [{"name": "find_longest_palindromic_substring", "parameters": {"s": "racecarannadrome"}}]}
+{"id": "t_0299", "calls": [{"name": "shares_float", "symbol": "TSLA"}, {"name": "shares_float", "symbol": "GE"}]}
+{"id": "t_0300", "calls": [{"name": "simulate_query_database", "table": "employees", "conditions": [{"condition": {"field": "age", "operator": ">", "value": 30}}, {"condition": {"field": "department", "operator": "=", "value": "HR"}}]}]}
+{"id": "t_0301", "calls": []}
+{"id": "t_0302", "calls": [{"name": "have_a_chat_with_our_bot", "question": "What is Islam?", "chathistory": "What is Dua to recite when you see a miraculous thing like Islam & AI? | There is no specific dua (supplication) mentioned in the Quran or Hadith that is to be recited when witnessing a miracle. However, Muslims are encouraged to constantly remember Allah and express their gratitude to Him for the blessings and miracles they witness in their lives. In general, it is recommended to say 'Subhan Allah' (Glory be to Allah) when witnessing something amazing or miraculous"}]}
+{"id": "t_0303", "calls": [{"name": "daily_match_list_live", "date": "12/03/2023"}]}
+{"id": "t_0304", "calls": [{"name": "calculate_factorial", "parameters": {"n": 3}}, {"name": "merge_dictionaries", "parameters": {"dict1": {"alpha": 1, "beta": 2}, "dict2": {"beta": 3, "gamma": 4}}}]}
+{"id": "t_0305", "calls": []}
+{"id": "t_0306", "calls": []}
+{"id": "t_0307", "calls": null}
+{"id": "t_0308", "calls": [{"name": "neuronal_activity_rate", "parameters": {"synaptic_input_rate": 50, "synaptic_weight": 1.5, "decay_constant": 0.2}}]}
+{"id": "t_0309", "calls": null}
+{"id": "t_0310", "calls": [{"name": "query", "ipaddress": "8.8.8.8"}]}
+{"id": "t_0311", "calls": [{"name": "feeds_list_similarities", "parameters": {"is_id": "24680", "limit": 15, "start": 100, "apifeedtype": "moreFrom", "authorid": "Yummly"}}, {"name": "detailed_cake_recipe_by_id", "parameters": {"is_id": "78901"}}, {"name": "get_food_by_id", "parameters": {"is_id": "35791"}}]}
+{"id": "t_0312", "calls": null}
+{"id": "t_0313", "calls": [{"name": "latest_rates", "base": "CHF", "currencies": "USD,EUR"}, {"name": "latest_rates", "base": "EUR", "currencies": "USD"}, {"name": "get_liquidity_value", "symbol": "BTC"}]}
+{"id": "t_0314", "calls": null}
+{"id": "t_0315", "calls": [{"name": "match_details_by_id", "parameters": {"match_id": "12345"}}, {"name": "match_details_by_id", "parameters": {"match_id": "67890"}}]}
+{"id": "t_0316", "calls": [{"name": "multi_search", "q": "peace", "per_page": 3, "page": 2, "text_format": "markdown"}, {"name": "multi_search", "q": "war", "per_page": 3, "page": 3, "text_format": "markdown"}]}
+{"id": "t_0317", "calls": null}
+{"id": "t_0318", "calls": [{"name": "data", "keyword": "DNS"}, {"name": "data", "keyword": "https://techblog.com"}]}
+{"id": "t_0319", "calls": [{"name": "get_specific_pizza", "parameters": {"is_id": 501}}, {"name": "get_specific_pizza", "parameters": {"is_id": 502}}, {"name": "get_specific_pizza", "parameters": {"is_id": 503}}]}
+{"id": "t_0320", "calls": []}
+{"id": "t_0321", "calls": []}
+{"id": "t_0322", "calls": [{"name": "search_all_players", "search_query": "Alice"}, {"name": "regular_dice", "dice": 6}]}
+{"id": "t_0323", "calls": null}
+{"id": "t_0324", "calls": []}
+{"id": "t_0325", "calls": [{"name": "convert_hsl", "parameters": {"h": 120, "l": 50, "s": 50}}]}
+{"id": "t_0326", "calls": [{"name": "get_5_day_forecast", "resort": "Whistler Blackcomb", "units": "m", "el": "bot"}, {"name": "get_5_day_forecast", "resort": "Park City", "units": "i", "el": "top"}]}
+{"id": "t_0327", "calls": [{"name": "get_a_conversation_turn", "is_id": 67890}, {"name": "get_a_conversation_turn", "is_id": "How do Muslims perform Hajj?"}]}
+{"id": "t_0328", "calls": [{"name": "get_result_by_date", "date": "2023-01-01"}, {"name": "drawing_by_date", "date": "2023-01-01"}]}
+{"id": "t_0329", "calls": [{"name": "is_valid_palindrome", "s": "A man, a plan, a canal Panama"}, {"name": "is_valid_palindrome", "s": "A man, a plan, a canal Panama."}]}
+{"id": "t_0330", "calls": []}
+{"id": "t_0331", "calls": [{"name": "get_companies_by_sic_code", "sic_code": 7374}, {"name": "getrandomsolution", "position": "UFF UUF"}]}
+{"id": "t_0332", "calls": [{"name": "theme_detail", "dtid": 556677}, {"name": "theme_detail", "dtid": 889900}, {"name": "theme_detail", "dtid": 223344}]}
+{"id": "t_0333", "calls": []}
+{"id": "t_0334", "calls": null}
+{"id": "t_0335", "calls": null}
+{"id": "t_0336", "calls": []}
+{"id": "t_0337", "calls": [{"name": "location", "identifier": "2018"}, {"name": "racecards", "date": "2022-12-25"}, {"name": "prematchform", "is_id": 1234}]}
+{"id": "t_0338", "calls": [{"name": "a_chapter_by_its_slug", "slug": "chapter-25", "provider": "toonix", "webtoon": "space-pirates"}, {"name": "drawing_by_date", "date": "07-10-2022"}]}
+{"id": "t_0339", "calls": [{"name": "concerts", "gl": "LA"}]}
+{"id": "t_0340", "calls": [{"name": "user_by_id", "is_id": "user123"}, {"name": "get_new_hashtags", "page": "0"}]}
+{"id": "t_0341", "calls": [{"name": "get_vessels_by_ship_name", "arguments": {"ship_name": "Majestic"}}]}
+{"id": "t_0342", "calls": [{"name": "merge_sorted_lists", "list1": [1, 2, 3, 7, 8], "list2": [7, 1, 8, 3, 2]}]}
+{"id": "t_0343", "calls": []}
+{"id": "t_0344", "calls": [{"name": "Alex", "reason": "interrupts others during conversations"}]}
+{"id": "t_0345", "calls": [{"name": "active_listings", "location": "berlin", "start_year": 2022, "start_month": 3, "number_of_months": 7}]}
+{"id": "t_0346", "calls": []}
+{"id": "t_0347", "calls": [{"name": "comments", "parameters": {"is_id": "abc123", "sort_by": "top"}}, {"name": "user_post_videos", "parameters": {"count": "20", "unique_id": "@user123", "cursor": "0"}}]}
+{"id": "t_0348", "calls": [{"name": "market_growth_technology_stocks", "parameters": {"start": 0, "limit": 5}}, {"name": "market_growth_technology_stocks", "parameters": {"start": 5, "limit": 5}}]}
+{"id": "t_0349", "calls": null}
+{"id": "t_0350", "calls": []}
+{"id": "t_0351", "calls": [{"name": "get_by_latin_name", "latin_name": "philodendron"}, {"name": "get_geo_location_of_ip_address", "ip": "1.1.1.1"}, {"name": "models_by_make", "make": "Honda"}]}
+{"id": "t_0352", "calls": [{"name": "tweets_by_userid", "userid": "123456789", "count": "20"}, {"name": "list_comments", "aweme_id": "abcdefg", "count": "10"}, {"name": "telegram_channel_info", "channel": "@examplechannel"}]}
+{"id": "t_0353", "calls": null}
+{"id": "t_0354", "calls": [{"name": "currency_exchange_rate", "from_symbol": "JPY", "to_symbol": "USD", "language": "en"}, {"name": "currency_exchange_rate", "from_symbol": "JPY", "to_symbol": "EUR", "language": "en"}, {"name": "currency_exchange_rate", "from_symbol": "JPY", "to_symbol": "GBP", "language": "en"}]}
+{"id": "t_0355", "calls": null}
+{"id": "t_0356", "calls": [{"name": "get_analysis", "domain": "wikipedia.org"}]}
+{"id": "t_0357", "calls": [{"name": "company_income_statement", "symbol": "MSFT:NASDAQ", "period": "ANNUAL", "language": "en"}]}
+{"id": "t_0358", "calls": [{"name": "directions_between_2_locations", "start_lat": 31.1991806, "end_lon": 31.23788289124186, "start_lon": 29.8951716, "end_lat": 30.02313795, "distance_unit": "km"}, {"name": "zipcode_by_city", "city": "El Gouna"}]}
+{"id": "t_0359", "calls": [{"name": "loginuser", "username": "helen_keller", "password": "blindfaith"}, {"name": "get_products_in_category", "category": "literature", "limit": 8, "skip": 20}]}
+{"id": "t_0360", "calls": null}
+{"id": "t_0361", "calls": [{"name": "prematchform", "parameters": {"is_id": 65432}}, {"name": "prematchform", "parameters": {"is_id": 32145}}]}
+{"id": "t_0362", "calls": null}
+{"id": "t_0363", "calls": [{"name": "auto_complete", "query": "Brisbane"}, {"name": "auto_complete", "query": "Adelaide"}]}
+{"id": "t_0364", "calls": []}
+{"id": "t_0365", "calls": null}
+{"id": "t_0366", "calls": [{"name": "get_team_passing_data", "year": 2019, "side": "defense"}]}
+{"id": "t_0367", "calls": [{"name": "stock_earnings", "symbol": "JPY"}, {"name": "stock_splits", "symbol": "CAD"}]}
+{"id": "t_0368", "calls": null}
+{"id": "t_0369", "calls": [{"name": "zappos_product_detail_by_product_id", "parameters": {"product_id": "123456789"}}, {"name": "products_detail", "parameters": {"country": "us", "lang": "en", "productcode": "037-1670-0000"}}]}
+{"id": "t_0370", "calls": []}
+{"id": "t_0371", "calls": [{"name": "get_latest_current_block", "chain": "BSC"}]}
+{"id": "t_0372", "calls": []}
+{"id": "t_0373", "calls": [{"name": "count_bits", "num": 5}, {"name": "count_bits", "num": 10}, {"name": "count_bits", "num": 15}, {"name": "count_bits", "num": 20}, {"name": "count_bits", "num": 25}, {"name": "expand_around_center", "s": "3648", "left": 1, "right": 4}]}
+{"id": "t_0374", "calls": [{"name": "v1_hobbies", "category": "sports_and_outdoors"}]}
+{"id": "t_0375", "calls": []}
+{"id": "t_0376", "calls": [{"name": "get_news", "category": "cryptocurrency", "region": "us"}, {"name": "nft_news", "nftnews": "gaming"}]}
+{"id": "t_0377", "calls": [{"name": "get_all_kfc_locations_by_state_and_city", "parameters": {"city": "Phoenix", "page": "0", "state": "AZ"}}, {"name": "domain_reputation", "parameters": {"domainname": "apple.com", "mode": "fast"}}]}
+{"id": "t_0378", "calls": []}
+{"id": "t_0379", "calls": [{"name": "major_league_soccer_standings", "season": "2021"}, {"name": "get_play_by_play", "is_id": "0021900127"}]}
+{"id": "t_0380", "calls": [{"name": "transliterate_any_to_latin", "arguments": {"text": "こんにちは"}}]}
+{"id": "t_0381", "calls": []}
+{"id": "t_0382", "calls": [{"name": "get_post_data_download_video_photo", "parameters": {"post_id": "adPXX3Q"}}]}
+{"id": "t_0383", "calls": [{"name": "street_level_outcomes", "parameters": {"date": "2023-04", "lat": "52.629729", "lng": "-1.131592"}}, {"name": "top_paid_mac_apps", "parameters": {"category": "6016", "country": "ca", "lang": "en", "num": 100}}]}
+{"id": "t_0384", "calls": [{"name": "get_case_by_id", "parameters": {"is_id": "case9876"}}, {"name": "getimage", "parameters": {"address": "Taj Mahal", "zoom": 5, "marker": 1, "output": "image", "width": 1024, "height": 1024, "type": "jpeg"}}]}
+{"id": "t_0385", "calls": null}
+{"id": "t_0386", "calls": null}
+{"id": "t_0387", "calls": null}
+{"id": "t_0388", "calls": [{"name": "search", "s": "Pride and Prejudice"}, {"name": "memre_api_v1_concepts_id", "is_id": 13579}]}
+{"id": "t_0389", "calls": null}
+{"id": "t_0390", "calls": null}
+{"id": "t_0391", "calls": [{"name": "find_n_largest_numbers", "parameters": {"nums": [15, 8, 22, 36, 10, 45, 29], "n": 3}}]}
+{"id": "t_0392", "calls": []}
+{"id": "t_0393", "calls": [{"name": "get_asn_by_country", "country_code": "CA"}, {"name": "by_location", "lat": "32.7157", "lng": "-117.1611", "radius": "8.0"}]}
+{"id": "t_0394", "calls": [{"name": "shazam_songs_get_details", "parameters": {"id": "12345", "locale": "fr"}}]}
+{"id": "t_0395", "calls": [{"name": "getdefinition", "word": "obfuscate"}, {"name": "search", "s": "Moby Dick"}]}
+{"id": "t_0396", "calls": [{"name": "independent_albums", "week": "2023-01-01"}]}
+{"id": "t_0397", "calls": [{"name": "artist_singles", "parameters": {"is_id": "7dGJo4pcD2V6oG8kP0tJRR", "limit": "10"}}]}
+{"id": "t_0398", "calls": [{"name": "calculate_quarterly_dividend", "parameters": {"total_dividend": 20000, "num_shares": 5000}}, {"name": "matrix_multiply", "parameters": {"matrix_a": [[1, 2, 3], [4, 5, 6]], "matrix_b": [[7, 8], [9, 10], [11, 12]]}}, {"name": "create_histogram", "parameters": {"data": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], "bins": 4}}]}
+{"id": "t_0399", "calls": null}
+{"id": "t_0400", "calls": null}
+{"id": "t_0401", "calls": [{"name": "convert_hex", "arguments": {"hex": "#778899"}}, {"name": "get_products_in_category", "arguments": {"category": "Beauty", "limit": 6}}]}
+{"id": "t_0402", "calls": null}
+{"id": "t_0403", "calls": [{"name": "independent_albums", "week": "2022-10-08"}, {"name": "independent_albums", "week": "2022-10-07"}]}
+{"id": "t_0404", "calls": [{"name": "get_sample_userprofile", "parameters": {"count": 10, "locale": "en"}}, {"name": "get_sample_userprofile", "parameters": {"count": 8, "locale": "es"}}]}
+{"id": "t_0405", "calls": [{"name": "hashtag_feed_video_posts", "parameters": {"name": "technology", "limit": 20}}, {"name": "get_user_info_by_user_id", "parameters": {"is_id": 987654321}}]}
+{"id": "t_0406", "calls": null}
+{"id": "t_0407", "calls": [{"name": "albums_get_related_artist", "parameters": {"is_id": "12345678", "l": "en-US"}}, {"name": "get_tracks", "parameters": {"ids": "track1,track2,track3"}}]}
+{"id": "t_0408", "calls": [{"name": "get_the_market_calendar", "arguments": {"month": "July", "year": "2023"}}, {"name": "news_v2_list_trending", "arguments": {"tag": "Sports", "count": "25"}}]}
+{"id": "t_0409", "calls": [{"name": "neuronal_activity_rate", "parameters": {"synaptic_input_rate": 1.0, "synaptic_weight": 1.0, "decay_constant": 1.0}}]}
+{"id": "t_0410", "calls": [{"name": "yh_historical", "ticker": "AMZN", "sdate": "2019-01-01", "edate": "2019-12-31"}, {"name": "earnings", "symbol": "AMZN"}]}
+{"id": "t_0411", "calls": null}
+{"id": "t_0412", "calls": []}
+{"id": "t_0413", "calls": []}
+{"id": "t_0414", "calls": null}
+{"id": "t_0415", "calls": []}
+{"id": "t_0416", "calls": null}
+{"id": "t_0417", "calls": [{"name": "get_user_highlights_tray_by_user_id", "user_id": 24680}, {"name": "get_user_highlights_tray_by_user_id", "user_id": 13579}]}
+{"id": "t_0418", "calls": null}
+{"id": "t_0419", "calls": [{"name": "market_data", "ticker": "AAPL"}, {"name": "market_data", "ticker": "TSLA"}, {"name": "latest_exchange_rates", "currencies": "USD,EUR,GBP"}, {"name": "latest_exchange_rates", "base": "USD"}]}
+{"id": "t_0420", "calls": [{"name": "users_favorite_get", "sm_uid": "user456", "type": "lyrics"}, {"name": "users_favorite_get", "sm_uid": "user789", "type": "artists"}]}
+{"id": "t_0421", "calls": [{"name": "factorial", "parameters": {"n": 8}}, {"name": "factorial", "parameters": {"n": 9}}]}
+{"id": "t_0422", "calls": [{"name": "validate_cpf_number", "arguments": {"n": "987.654.321-00"}}, {"name": "pluses_and_minuses_of_the_car", "arguments": {"year": "2018", "make": "Honda", "model": "Civic"}}]}
+{"id": "t_0423", "calls": null}
+{"id": "t_0424", "calls": [{"name": "reverse_string", "parameters": {"text": "Python is fun"}}]}
+{"id": "t_0425", "calls": null}
+{"id": "t_0426", "calls": []}
+{"id": "t_0427", "calls": [{"name": "get_a_random_quote_tagged_by_a_specific_tag", "tag": "motivation"}]}
+{"id": "t_0428", "calls": [{"name": "get_by_tvdb_id", "parameters": {"tv": 334455}}, {"name": "match_embed_link", "parameters": {"matchid": 667788}}]}
+{"id": "t_0429", "calls": null}
+{"id": "t_0430", "calls": [{"name": "getlearningresources", "page": 5}, {"name": "onpage_seo_analyze", "website": "www.testwebsite.org"}, {"name": "search_patent", "q": "AI in healthcare", "ds": "EPO"}]}
+{"id": "t_0431", "calls": null}
+{"id": "t_0432", "calls": [{"name": "get_a_conversation_turn", "is_id": 101}, {"name": "get_a_conversation_turn", "is_id": 102}]}
+{"id": "t_0433", "calls": []}
+{"id": "t_0434", "calls": [{"name": "find_longest_word", "words": ["Debit card", "Bad credit"]}, {"name": "is_anagram_phrase", "phrase1": "Debit card", "phrase2": "Bad credit"}]}
+{"id": "t_0435", "calls": null}
+{"id": "t_0436", "calls": [{"name": "note_duration", "parameters": {"freq1": 523, "freq2": 659, "bpm": 90}}, {"name": "create_histogram", "parameters": {"data": [160, 170, 165, 175, 180, 172, 168, 176, 182, 178], "bins": 8}}]}
+{"id": "t_0437", "calls": [{"name": "tweet_details", "tweetid": "1382558767885810176"}, {"name": "video_data", "video_id": "dQw4w9WgXcQ"}]}
+{"id": "t_0438", "calls": [{"name": "quotes_get_mashup", "symbol": "AAPL"}, {"name": "yh_historical", "ticker": "AAPL"}]}
+{"id": "t_0439", "calls": null}
+{"id": "t_0440", "calls": null}
+{"id": "t_0441", "calls": [{"name": "fetch_track_details", "track_id": "6y0igZArWnL6O91FH8sXDh"}]}
+{"id": "t_0442", "calls": [{"name": "predict_evolution_rate", "parameters": {"species": "Equus ferus caballus", "years": 2000, "model": "Lamarck"}}, {"name": "predict_evolution_rate", "parameters": {"species": "Vulpes vulpes", "years": 1000, "model": "Darwin"}}]}
+{"id": "t_0443", "calls": [{"name": "get_user_follow_list", "sec_uid": "123456789", "type": "followers"}, {"name": "example.io"}]}
+{"id": "t_0444", "calls": [{"name": "is_valid_palindrome", "parameters": {"s": "85.5"}}]}
+{"id": "t_0445", "calls": [{"name": "getinfo", "parameters": {"mobno": 8123456789}}]}
+{"id": "t_0446", "calls": [{"name": "get_city_from_zipcode", "parameters": {"zipcode": "20009"}}, {"name": "structural_analysis", "parameters": {"building_id": "456", "floor_numbers": [3, 7, 9], "analysis_mode": "static"}}]}
+{"id": "t_0447", "calls": [{"name": "recordcount", "rows": 400}]}
+{"id": "t_0448", "calls": [{"name": "facilities_lookup", "parameters": {"city": "Luxor", "gov": "Luxor", "limit": "8", "type": "bank"}}]}
+{"id": "t_0449", "calls": [{"name": "find_next_greater_element", "parameters": {"nums": [9, 7, 5, 3, 1]}}, {"name": "future_investment_value", "parameters": {"present_value": 3000, "annual_interest_rate": 0.04, "years": 15}}]}
+{"id": "t_0450", "calls": [{"name": "hsl_to_rgb", "parameters": {"h": 150, "l": 40, "s": 15}}]}
+{"id": "t_0451", "calls": [{"name": "phone_number", "phone": "+447911123456"}]}
+{"id": "t_0452", "calls": null}
+{"id": "t_0453", "calls": null}
+{"id": "t_0454", "calls": null}
+{"id": "t_0455", "calls": [{"name": "get_by_origin", "origin": "Africa"}]}
+{"id": "t_0456", "calls": [{"name": "regular_dice", "dice": 2}, {"name": "matchmaking_matches", "limit": 50, "page": 0}]}
+{"id": "t_0457", "calls": []}
+{"id": "t_0458", "calls": [{"name": "can_attend_all_meetings", "intervals": [{"start_time": 3, "end_time": 3}]}, {"name": "std_deviation", "numbers": [1, 2, 3, 4, 5]}]}
+{"id": "t_0459", "calls": [{"name": "drink_by_id", "is_id": "24680"}, {"name": "search_foods_using_keywords", "query": "beef tomato", "brandowner": "Kar Nut Products Company", "pagesize": "1", "pagenumber": "1"}, {"name": "menudetails", "lang": "es", "is_id": "13579"}]}
+{"id": "t_0460", "calls": [{"name": "is_anagram_phrase", "phrase1": "Dormitory", "phrase2": "Dirty room"}]}
+{"id": "t_0461", "calls": null}
+{"id": "t_0462", "calls": null}
+{"id": "t_0463", "calls": []}
+{"id": "t_0464", "calls": null}
+{"id": "t_0465", "calls": [{"name": "get_quote_by_year", "year": 2010}, {"name": "get_individual_quotes_by_quote_id", "is_id": 123456}, {"name": "get_movies_by_name", "movie_name": "Inception"}]}
+{"id": "t_0466", "calls": [{"name": "article_page", "id": 707, "limit": 7}, {"name": "article_page", "id": 808, "limit": 7}]}
+{"id": "t_0467", "calls": []}
+{"id": "t_0468", "calls": [{"name": "note_duration", "parameters": {"bpm": 150, "freq1": 110, "freq2": 220}}, {"name": "least_common_multiple", "parameters": {"a": 15, "b": 25}}]}
+{"id": "t_0469", "calls": []}
+{"id": "t_0470", "calls": null}
+{"id": "t_0471", "calls": [{"name": "get_role_ids", "document_id": "MNO345"}, {"name": "auto_complete", "prefix": "studio", "country": "pt"}]}
+{"id": "t_0472", "calls": [{"name": "hot_100_songs", "year": "2018"}, {"name": "independent_albums", "week": "2023-09-30"}]}
+{"id": "t_0473", "calls": null}
+{"id": "t_0474", "calls": [{"name": "basic_search", "q": "Netflix original movies", "limit": 30, "offset": 0}]}
+{"id": "t_0475", "calls": null}
+{"id": "t_0476", "calls": [{"name": "get_product", "parameters": {"is_id": 456789, "locale": "es_ES"}}]}
+{"id": "t_0477", "calls": [{"name": "highlights", "username": "taylorswift"}, {"name": "net", "domain": "musicforum.net"}]}
+{"id": "t_0478", "calls": [{"name": "get_home_page_overview", "region": "GB"}]}
+{"id": "t_0479", "calls": []}
+{"id": "t_0480", "calls": [{"name": "get_horoscope_multilingual", "parameters": {"language": "ko", "period": "daily", "sign": "pisces", "type": "general"}}, {"name": "get_horoscope_multilingual", "parameters": {"language": "es", "period": "weekly", "sign": "libra", "type": "general"}}]}
+{"id": "t_0481", "calls": [{"name": "analysis", "url": "https://www.example.com"}, {"name": "dns", "domain": "example.com"}]}
+{"id": "t_0482", "calls": [{"name": "cash_flow_statement", "parameters": {"stock": "MSFT", "apikey": "demo", "period": "annual"}}, {"name": "cash_flow_statement", "parameters": {"stock": "AMZN", "apikey": "demo", "period": "annual"}}, {"name": "cash_flow_statement", "parameters": {"stock": "NFLX", "apikey": "demo", "period": "annual"}}]}
+{"id": "t_0483", "calls": []}
+{"id": "t_0484", "calls": null}
+{"id": "t_0485", "calls": [{"name": "triangle_area", "parameters": {"base": 40.5, "height": 10.5}}]}
+{"id": "t_0486", "calls": [{"name": "check", "domain": "wikipedia.org", "extended": "true"}, {"name": "check", "domain": "google.com", "extended": "true"}]}
+{"id": "t_0487", "calls": []}
+{"id": "t_0488", "calls": null}
+{"id": "t_0489", "calls": null}
+{"id": "t_0490", "calls": [{"name": "artist_featuring", "parameters": {"is_id": "2hazlnJEBGvigQaOg9YNgw"}}, {"name": "top_artists_male", "parameters": {"year": "2017"}}]}
+{"id": "t_0491", "calls": [{"name": "is_valid_email", "email": "admin@example.net"}, {"name": "predict_forest_area", "location": "Siberia", "num_years": 15, "include_humans": false}]}
+{"id": "t_0492", "calls": [{"name": "is_armstrong_number", "parameters": {"num": 9474}}, {"name": "calculate_grade", "parameters": {"scores": [92, 88, 95, 89], "weights": [0.25, 0.25, 0.25, 0.25]}}]}
+{"id": "t_0493", "calls": null}
+{"id": "t_0494", "calls": []}
+{"id": "t_0495", "calls": null}
+{"id": "t_0496", "calls": [{"name": "v3_auto_complete", "q": "EUR/USD"}, {"name": "v3_auto_complete", "q": "GBP/USD"}, {"name": "time_series", "symbol": "EUR/USD", "interval": "1week", "outputsize": 1, "format": "json"}]}
+{"id": "t_0497", "calls": [{"name": "daily_forecast_5_days", "parameters": {"latitude": "40.7128", "longitude": "74.0060"}}]}
+{"id": "t_0498", "calls": [{"name": "is_perfect_square", "parameters": {"num": 144}}]}
+{"id": "t_0499", "calls": [{"name": "asoy", "year": 2008}]}
+{"id": "t_0500", "calls": [{"name": "find_first_non_repeating_char", "s": "balloon"}, {"name": "generate_random_string", "length": 5, "uppercase": false, "lowercase": false, "digits": true, "special_chars": true}]}
