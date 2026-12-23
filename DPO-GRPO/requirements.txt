@@ -1,0 +1,16 @@
+# Match the dependency pins in the comparison repository; GPU validation is separate.
+torch==2.14.1
+transformers==5.27.0
+trl==1.19.0
+peft==0.22.0
+accelerate==1.16.0
+datasets==5.2.0
+bitsandbytes==0.50.2
+fla-core==0.6.1
+kernels==0.19.1
+tokenizers==0.23.3
+safetensors==0.8.0
+triton==3.8.0
+matplotlib==3.10.0
+numpy==2.4.6
+huggingface-hub==2.7.0
